@@ -1,11 +1,7 @@
 # Github Actions Tutorial
 
 ## Introduction
-Github Actions is a CI/CD tool that allows you to automate your workflow. It is a powerful tool that can be used to build, test, package, release, and deploy your code. In this tutorial, we will learn how to create a Github Actions workflow.
-
-## Prerequisites
-- Github account
-- Repository with code (you can use this repository)
+This is a practical project to setup CI/CD pipeline with Github Actions. It is a CI/CD tool that allows you to automate your workflow. It is a powerful tool that can be used to build, test, package, release, and deploy your code. 
 
 ## Steps
 2. Create a new file in the `.github/workflows` directory
@@ -13,7 +9,7 @@ Github Actions is a CI/CD tool that allows you to automate your workflow. It is 
 4. Push the changes to the repository
 5. Check the Actions tab in the repository
 
-## Example Workflow
+## Workflow
 ```yaml
 name: Test Project
 
