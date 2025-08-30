@@ -1,4 +1,4 @@
-# Github Actions Tutorial
+# Github Actions
 
 ## Introduction
 This is a practical project to setup CI/CD pipeline with Github Actions. It is a CI/CD tool that allows you to automate your workflow. It is a powerful tool that can be used to build, test, package, release, and deploy your code. 
